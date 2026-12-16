@@ -11,18 +11,18 @@
             data-td-api-key="{TD_API_KEY}"
     ></script>
     <script>
-        // Corgi short sleeve men's t-shirt (model R2200) - two color variants
+        // Sphene oxford men's shirt (model 39500) - two color variants (White M, Black M)
         const addVariants = (b) => {
-            b.addVariant('R2200D94');
-            b.addVariant('R2200E13');
+            b.addVariant('39500012');
+            b.addVariant('39500902');
         };
 
         const td_open_two_positions = () => {
             console.log("Opening with two print positions...");
             window.tronDesigner
                 .setExactProduct('PFC', undefined, addVariants)
-                .addExactPrinting('LEFTCHEST', 'MR07')
-                .addExactPrinting('RIGHTCHEST', 'MR07')
+                .addExactPrinting('LEFTCHEST', 'MR05')
+                .addExactPrinting('RIGHTCHEST', 'MR05')
                 .open({mode: "dialog"});
         }
 
@@ -30,10 +30,10 @@
             console.log("Opening with multiple print positions...");
             window.tronDesigner
                 .setExactProduct('PFC', undefined, addVariants)
-                .addExactPrinting('LEFTCHEST', 'MR07')
-                .addExactPrinting('RIGHTCHEST', 'MR07')
-                .addExactPrinting('LEFTBICEP', 'MR07')
-                .addExactPrinting('RIGHTBICEP', 'MR07')
+                .addExactPrinting('LEFTCHEST', 'MR05')
+                .addExactPrinting('RIGHTCHEST', 'MR05')
+                .addExactPrinting('LEFTBICEP', 'MR05')
+                .addExactPrinting('RIGHTBICEP', 'MR05')
                 .open({mode: "dialog"});
         }
 
@@ -46,17 +46,17 @@
                     "addPrintings": [
                         {
                             "printPositionCode": "LEFTCHEST",
-                            "printTechnologyCode": "MR07"
+                            "printTechnologyCode": "MR05"
                         },
                         {
                             "printPositionCode": "RIGHTCHEST",
-                            "printTechnologyCode": "MR07"
+                            "printTechnologyCode": "MR05"
                         }
                     ],
                     "addProducts": {
                         "supplierCode": "PFC",
                         "model": {
-                            "modelCode": "R2200"
+                            "modelCode": "39500"
                         }
                     }
                 }
@@ -69,8 +69,8 @@
 
             // Simulate dynamic configuration from user selection
             const positions = [
-                {position: 'LEFTCHEST', technology: 'MR07'},
-                {position: 'RIGHTCHEST', technology: 'MR07'},
+                {position: 'LEFTCHEST', technology: 'MR05'},
+                {position: 'RIGHTCHEST', technology: 'MR05'},
             ];
 
             td.setExactProduct('PFC', undefined, addVariants);
@@ -114,11 +114,11 @@
 <div class="examples">
     <div class="example">
         <div style="position: relative; width: 300px; height: 300px;">
-            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/3746dce3-68a8-4947-af32-e2bb801c8b04"
-                 alt="Corgi short sleeve men's t-shirt"
+            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/9076f84e-7454-4eec-86f5-5719e61b20a9"
+                 alt="Sphene 165 g/m² oxford men's shirt"
                  style="position: absolute; top: 0; left: 0; width: 60%;  z-index: 1;"/>
-            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/eeb941a5-d4d5-464c-b322-6d784dca7372"
-                 alt="Corgi short sleeve men's t-shirt"
+            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/aef23009-0c25-4f20-a18a-c072defed556"
+                 alt="Sphene 165 g/m² oxford men's shirt"
                  style="position: absolute; bottom: 0; right: 0; width: 60%; z-index: 2;"/>
         </div>
         <div class="actions">
@@ -133,17 +133,17 @@
 
     <div class="example">
         <div style="position: relative; width: 300px; height: 300px;">
-            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/b53a61f5-e757-4ff8-a6ee-7afe3508e2a1"
-                 alt="Corgi short sleeve men's t-shirt"
+            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/91d40894-884f-4007-9558-ed3b744fa41c"
+                 alt="Sphene 165 g/m² oxford men's shirt"
                  style="position: absolute; top: 0; left: 0; width: 60%;  z-index: 1;"/>
-            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/eeb941a5-d4d5-464c-b322-6d784dca7372"
-                 alt="Corgi short sleeve men's t-shirt"
+            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/aef23009-0c25-4f20-a18a-c072defed556"
+                 alt="Sphene 165 g/m² oxford men's shirt"
                  style="position: absolute; bottom: 0; right: 0; width: 60%; z-index: 5;"/>
-            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/35caf485-965c-4f63-911c-96aa54d63047"
-                 alt="Corgi short sleeve men's t-shirt"
+            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/72ac7701-8d81-49d8-9f2f-76fe63560d85"
+                 alt="Sphene 165 g/m² oxford men's shirt"
                  style="position: absolute; top: 0; right: 0; width: 60%;  z-index: 3;"/>
-            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/3746dce3-68a8-4947-af32-e2bb801c8b04"
-                 alt="Corgi short sleeve men's t-shirt"
+            <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/9076f84e-7454-4eec-86f5-5719e61b20a9"
+                 alt="Sphene 165 g/m² oxford men's shirt"
                  style="position: absolute; bottom: 0; left: 0; width: 60%; z-index: 4;"/>
         </div>
         <div class="actions">
@@ -157,8 +157,8 @@
     </div>
 
     <div class="example">
-        <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/eeb941a5-d4d5-464c-b322-6d784dca7372"
-             alt="Corgi short sleeve men's t-shirt"/>
+        <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/aef23009-0c25-4f20-a18a-c072defed556"
+             alt="Sphene 165 g/m² oxford men's shirt"/>
         <div class="actions">
             <h4>Partial Mode - Multiple Positions</h4>
             <button class="btn" onclick="td_open_partial_multiple()">
@@ -170,8 +170,8 @@
     </div>
 
     <div class="example">
-        <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/eeb941a5-d4d5-464c-b322-6d784dca7372"
-             alt="Corgi short sleeve men's t-shirt"/>
+        <img src="https://troncloudprod.blob.core.windows.net/mockup-preview-images/aef23009-0c25-4f20-a18a-c072defed556"
+             alt="Sphene 165 g/m² oxford men's shirt"/>
         <div class="actions">
             <h4>Dynamic Configuration</h4>
             <button class="btn" onclick="td_open_dynamic_positions()">
@@ -189,12 +189,12 @@
     <h4>1. Using JS Builder API</h4>
     <pre style="background: #fff; padding: 15px; border-radius: 4px; overflow-x: auto; font-size: 12px;"><code>window.tronDesigner
     .setExactProduct('PFC', undefined, (b) =&gt; {
-        b.addVariant('R2200D94');
-        b.addVariant('R2200E13');
+        b.addVariant('39500012');
+        b.addVariant('39500902');
     })
     // Add multiple print positions
-    .addExactPrinting('LEFTCHEST', 'MR07')
-    .addExactPrinting('RIGHTCHEST', 'MR07')
+    .addExactPrinting('LEFTCHEST', 'MR05')
+    .addExactPrinting('RIGHTCHEST', 'MR05')
     .open({mode: "dialog"});</code></pre>
 
     <h4 style="margin-top: 20px;">2. Using JSON Configuration</h4>
@@ -205,16 +205,16 @@
         "addPrintings": [
             {
                 "printPositionCode": "LEFTCHEST",
-                "printTechnologyCode": "MR07"
+                "printTechnologyCode": "MR05"
             },
             {
                 "printPositionCode": "RIGHTCHEST",
-                "printTechnologyCode": "MR07"
+                "printTechnologyCode": "MR05"
             }
         ],
         "addProducts": {
             "supplierCode": "PFC",
-            "model": {"modelCode": "R2200"}
+            "model": {"modelCode": "39500"}
         }
     }
 }, {mode: "dialog"});</code></pre>
@@ -222,18 +222,18 @@
     <h4 style="margin-top: 20px;">3. Dynamic from Array</h4>
     <pre style="background: #fff; padding: 15px; border-radius: 4px; overflow-x: auto; font-size: 12px;"><code>const td = window.tronDesigner;
 const positions = [
-    {position: 'LEFTCHEST', technology: 'MR07'},
-    {position: 'RIGHTCHEST', technology: 'MR07'},
+    {position: 'LEFTCHEST', technology: 'MR05'},
+    {position: 'RIGHTCHEST', technology: 'MR05'},
 ];
 
-td.setExactProduct('PFC', undefined, (b) =&gt; b.addVariant('R2200D94'));
+td.setExactProduct('PFC', undefined, (b) =&gt; b.addVariant('39500012'));
 positions.forEach(p =&gt; td.addExactPrinting(p.position, p.technology));
 
 // open() uses everything collected on the builder and then resets it
 td.open({mode: "dialog"});</code></pre>
 
     <p style="margin-top: 20px;"><strong>Note:</strong> print position and technology codes must match the codes of the product's
-        print options in TronCloud (for this t-shirt <code>LEFTCHEST</code>, <code>RIGHTCHEST</code>, <code>LEFTBICEP</code>,
+        print options in TronCloud (for this shirt <code>LEFTCHEST</code>, <code>RIGHTCHEST</code>, <code>LEFTBICEP</code>,
         <code>RIGHTBICEP</code>). If a print option has no mockup image, the editor first asks the customer to choose one.</p>
 
     <h4 style="margin-top: 20px;">Benefits of Multiple Printings</h4>
